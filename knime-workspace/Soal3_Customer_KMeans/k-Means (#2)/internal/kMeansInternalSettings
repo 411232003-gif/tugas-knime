@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="kMeans">
+    <entry key="dimensions" type="xint" value="4"/>
+    <entry key="ignoredColumns" type="xint" value="1"/>
+    <config key="clusterCoverage">
+        <entry key="array-size" type="xint" value="3"/>
+        <entry key="0" type="xint" value="2"/>
+        <entry key="1" type="xint" value="2"/>
+        <entry key="2" type="xint" value="3"/>
+    </config>
+    <config key="kMeansCluster0">
+        <entry key="array-size" type="xint" value="3"/>
+        <entry key="0" type="xdouble" value="22.5"/>
+        <entry key="1" type="xdouble" value="21.0"/>
+        <entry key="2" type="xdouble" value="82.5"/>
+    </config>
+    <config key="kMeansCluster1">
+        <entry key="array-size" type="xint" value="3"/>
+        <entry key="0" type="xdouble" value="27.5"/>
+        <entry key="1" type="xdouble" value="30.0"/>
+        <entry key="2" type="xdouble" value="50.0"/>
+    </config>
+    <config key="kMeansCluster2">
+        <entry key="array-size" type="xint" value="3"/>
+        <entry key="0" type="xdouble" value="40.0"/>
+        <entry key="1" type="xdouble" value="65.0"/>
+        <entry key="2" type="xdouble" value="15.0"/>
+    </config>
+    <config key="FeatureNames">
+        <entry key="array-size" type="xint" value="4"/>
+        <entry key="0" type="xstring" value="Age"/>
+        <entry key="1" type="xstring" value="Income"/>
+        <entry key="2" type="xstring" value="Spending_Score"/>
+        <entry key="3" type="xstring" isnull="true" value=""/>
+    </config>
+</config>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><met:KNIMEMetaInfo xmlns:met="http://www.knime.org/2.9/metainfo">
+<met:element form="text" read-only="false" name="Author">411232003</met:element>
+<met:element form="date" read-only="false" name="Creation Date">30/11/2026/14:00:00 +07:00</met:element>
+<met:element form="multiline" read-only="false" name="Comments"></met:element>
+</met:KNIMEMetaInfo>
